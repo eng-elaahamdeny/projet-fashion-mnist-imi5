@@ -1,9 +1,9 @@
 # Projet IA : classification d'images de vêtements (Fashion-MNIST)
 
-**Matière :** Intelligence artificielle // 
-**Prof :** M. Saber Tlili //
-**Filière :** 5e année IMI - INSAT, Université de Carthage //
-**Année universitaire :** 2026–2027 //
+**Matière :** Intelligence artificielle
+**Prof :** M. Saber Tlili
+**Filière :** 5e année IMI - INSAT, Université de Carthage 
+**Année universitaire :** 2026–2027
 
 **Réalisé par :** Elaa Hamdani, Ranim Essid, Bochra Rahmen Chebbi, Samar Guizani
 
